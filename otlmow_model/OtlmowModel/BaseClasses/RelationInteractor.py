@@ -24,6 +24,12 @@ class RelationInteractor:
         super().__init__()
 
         self._valid_relations = {}
+        for cls in reversed(type(self).__mro__):
+            relations = cls.__dict__.get('_VALID_RELATIONS')
+            if not relations:
+                continue
+            for relation, target, direction, deprecated in relations:
+                self.add_valid_relation(relation, target, direction, deprecated or '')
 
     def _get_all_concrete_relations(self, model_directory: Path | None = None):
         class_dict = get_hardcoded_class_dict(model_directory)
