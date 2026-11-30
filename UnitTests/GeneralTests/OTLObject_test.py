@@ -2004,3 +2004,23 @@ def test_get_all_concrete_relations_real_class():
             '',
         ),
     ]
+
+
+def test_get_all_concrete_relations_includes_inherited_base_relations():
+    kl = Klimatisatie()
+    relations = list(kl._get_all_concrete_relations())
+
+    relation_targets = {(relation, target) for _, relation, target, _, _ in relations}
+
+    assert (
+        'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftBetrokkene',
+        'http://purl.org/dc/terms/Agent',
+    ) in relation_targets
+    assert (
+        'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#LigtOp',
+        'https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#Derdenobject',
+    ) in relation_targets
+    assert (
+        'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Sturing',
+        'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#IOKaart',
+    ) in relation_targets
