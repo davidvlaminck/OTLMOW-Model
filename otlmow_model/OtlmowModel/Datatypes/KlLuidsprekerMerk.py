@@ -24,7 +24,12 @@ class KlLuidsprekerMerk(KeuzelijstField):
                                      label='IC Audio',
                                      status='ingebruik',
                                      definitie='IC Audio',
-                                     objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/ic-audio')
+                                     objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/ic-audio'),
+        'smartsd': KeuzelijstWaarde(invulwaarde='smartsd',
+                                    label='SmartSD',
+                                    status='ingebruik',
+                                    definitie='SmartSD',
+                                    objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/smartsd')
     })
 
     @classmethod

@@ -2,6 +2,7 @@
 from types import MappingProxyType
 
 from ..BaseClasses.KeuzelijstField import KeuzelijstField
+from ..BaseClasses.KeuzelijstWaarde import KeuzelijstWaarde
 
 
 # Generated with OTLEnumerationCreator. To modify: extend, do not edit
@@ -13,7 +14,12 @@ class KlBadgelezerModelnaam(KeuzelijstField):
     definition = 'Lijst van modelnamen voor badgelezers volgens de fabrikant.'
     status = 'ingebruik'
     codelist = 'https://wegenenverkeer.data.vlaanderen.be/id/conceptscheme/KlBadgelezerModelnaam'
-    options: MappingProxyType = MappingProxyType({
+    options: MappingProxyType[str, KeuzelijstWaarde] = MappingProxyType({
+        'architect-blue-card-qr-code': KeuzelijstWaarde(invulwaarde='architect-blue-card-qr-code',
+                                                        label='Architect Blue Card & QR Code',
+                                                        status='ingebruik',
+                                                        definitie='Architect Blue Card & QR Code',
+                                                        objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlBadgelezerModelnaam/architect-blue-card-qr-code')
     })
 
     @classmethod

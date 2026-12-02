@@ -29,7 +29,12 @@ class KlLuidsprekerModelnaam(KeuzelijstField):
                                             label='DK 30/T-EN54-PG',
                                             status='ingebruik',
                                             definitie='DK 30/T-EN54-PG',
-                                            objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerModelnaam/dk-30-t-en54-pg')
+                                            objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerModelnaam/dk-30-t-en54-pg'),
+        'ts-441': KeuzelijstWaarde(invulwaarde='ts-441',
+                                   label='TS-441',
+                                   status='ingebruik',
+                                   definitie='Eenvoudige binnensirene.',
+                                   objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerModelnaam/ts-441')
     })
 
     @classmethod

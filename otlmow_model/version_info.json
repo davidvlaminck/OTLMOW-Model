@@ -1,8 +1,8 @@
 {
     "current": {
-        "model_version": "2.21.2.1",
+        "model_version": "2.21.2.2",
         "otl_version": "2.21.0",
-        "created_at": "2026-12-01T09:23:12",
+        "created_at": "2026-12-02T16:06:04",
         "created_by": "automatic_update.py"
     },
     "history": {
@@ -3927,6 +3927,19 @@
             "updated_enums": true,
             "enums_updated": [
                 "KlRioleringStelsel"
+            ]
+        },
+        "2.21.2.2": {
+            "previous_version": "2.21.2.1",
+            "updated_class_model": false,
+            "updated_enums": true,
+            "enums_updated": [
+                "KlAantalLampenIVSB",
+                "KlBadgelezerMerk",
+                "KlBadgelezerModelnaam",
+                "KlCameraModelnaam",
+                "KlLuidsprekerMerk",
+                "KlLuidsprekerModelnaam"
             ]
         }
     }
