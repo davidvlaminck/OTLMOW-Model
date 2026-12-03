@@ -15,6 +15,11 @@ class KlLuidsprekerMerk(KeuzelijstField):
     status = 'ingebruik'
     codelist = 'https://wegenenverkeer.data.vlaanderen.be/id/conceptscheme/KlLuidsprekerMerk'
     options: MappingProxyType[str, KeuzelijstWaarde] = MappingProxyType({
+        'csag': KeuzelijstWaarde(invulwaarde='csag',
+                                 label='CSAG',
+                                 status='ingebruik',
+                                 definitie='CSAG',
+                                 objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/csag'),
         'harman': KeuzelijstWaarde(invulwaarde='harman',
                                    label='Harman',
                                    status='ingebruik',
@@ -25,9 +30,14 @@ class KlLuidsprekerMerk(KeuzelijstField):
                                      status='ingebruik',
                                      definitie='IC Audio',
                                      objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/ic-audio'),
+        'inim': KeuzelijstWaarde(invulwaarde='inim',
+                                 label='Inim',
+                                 status='ingebruik',
+                                 definitie='inim',
+                                 objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/inim'),
         'smartsd': KeuzelijstWaarde(invulwaarde='smartsd',
                                     label='SmartSD',
-                                    status='ingebruik',
+                                    status='verwijderd',
                                     definitie='SmartSD',
                                     objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlLuidsprekerMerk/smartsd')
     })
