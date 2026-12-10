@@ -1,8 +1,8 @@
 {
     "current": {
-        "model_version": "2.21.2.4",
+        "model_version": "2.21.2.5",
         "otl_version": "2.21.0",
-        "created_at": "2026-12-09T04:46:01",
+        "created_at": "2026-12-10T08:49:53",
         "created_by": "automatic_update.py"
     },
     "history": {
@@ -3961,6 +3961,14 @@
             "enums_updated": [
                 "KlAantalLampenIVSB",
                 "KlCameraModelnaam"
+            ]
+        },
+        "2.21.2.5": {
+            "previous_version": "2.21.2.4",
+            "updated_class_model": false,
+            "updated_enums": true,
+            "enums_updated": [
+                "KlLumenOutput"
             ]
         }
     }
