@@ -15,6 +15,11 @@ class KlToegangspoortModelnaam(KeuzelijstField):
     status = 'ingebruik'
     codelist = 'https://wegenenverkeer.data.vlaanderen.be/id/conceptscheme/KlToegangspoortModelnaam'
     options: MappingProxyType[str, KeuzelijstWaarde] = MappingProxyType({
+        'resistor': KeuzelijstWaarde(invulwaarde='resistor',
+                                     label='Resistor',
+                                     status='ingebruik',
+                                     definitie='Resistor',
+                                     objectUri='https://wegenenverkeer.data.vlaanderen.be/id/concept/KlToegangspoortModelnaam/resistor'),
         'terminus': KeuzelijstWaarde(invulwaarde='terminus',
                                      label='Terminus',
                                      status='ingebruik',

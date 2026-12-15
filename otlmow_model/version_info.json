@@ -1,8 +1,8 @@
 {
     "current": {
-        "model_version": "2.21.2.5",
+        "model_version": "2.21.2.6",
         "otl_version": "2.21.0",
-        "created_at": "2026-12-10T08:49:53",
+        "created_at": "2026-12-15T14:58:10",
         "created_by": "automatic_update.py"
     },
     "history": {
@@ -3969,6 +3969,16 @@
             "updated_enums": true,
             "enums_updated": [
                 "KlLumenOutput"
+            ]
+        },
+        "2.21.2.6": {
+            "previous_version": "2.21.2.5",
+            "updated_class_model": false,
+            "updated_enums": true,
+            "enums_updated": [
+                "KlAfsluitingMerk",
+                "KlAfsluitingModelnaam",
+                "KlToegangspoortModelnaam"
             ]
         }
     }
